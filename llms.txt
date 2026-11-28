@@ -18,7 +18,6 @@
 - Več materialov in vrst plošč v eni kosovnici, knjižnica lastnih plošč
 - Skupine kosov, približna cena
 - Prikaz uporabnih ostankov pri vsakem razrezu
-- Hitri model: 3D model elementa z izometrijo, prenos kosov v kosovnico in izvoz .obj
 - Izvoz: PDF razreza, XLSX, CSV, DXF za CNC, vse v ZIP; deljenje s povezavo
 - Namestitev kot aplikacija (PWA), deluje tudi brez povezave
 
